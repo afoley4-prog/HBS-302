@@ -176,6 +176,11 @@ esttab model1 model2 model3 using "MMR_regression.rtf", replace ///
     label nocons ///
     addnotes("Robust standard errors in parentheses.")
 
+/* closes log file */
+log close
+/* clears data */
+clear
+
 /* 6. Summary */
 /* Overall, both independent variables, the proportion of births by unmarried mothers and the proportion of single mother households in poverty in each state, had a positive correlation with the maternal mortality rate in each state. This matches my hypothesis. I wanted to look at these variables specifically because I believe that they demonstrate some of the main social barriers that drive maternal mortality rates. Those who are impoverished, particularly single mothers, face barriers to accessing health care. Further, single mothers may not be taken as seriously and may not receive the highest quality of medical care. I hypothesize that the lack of access to medical care is a driving force of maternal mortality rates. While these variables did have a positive correlation, the model could only explain 38% of the variation in maternal mortality rate. Thus, I may look at more specific variables regarding medical care relative to maternal mortality rates. I may also pull data about health care for a regression model with my existing variables to understand how social barriers like single motherhood and poverty impact heathcare, which will in turn impact maternal mortality rates. */
 
